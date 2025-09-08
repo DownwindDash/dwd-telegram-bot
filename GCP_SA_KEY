@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "dwdforecast",
+  "private_key_id": "dd599efd42ac179575edef254d09cd3902dfd3c1",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkM27Av+Q8MlU8\nancjkIUoHuQetuT3lZ27Vwc8t5L1E/HemAbkh26zAK8SEJ4jPcySI4szGu7N7Izw\nQmegrn455ol8s5Sq1XtIdxbfBMGZlsKCvb9s8Uy7PZ/UqCLrWykDPf8JwktSdUSj\neptDa3PsTqrSw/WD0bEZXBDfyRYYZA9GYyberwEDmvWnKng2xQ5SJNiI7MK8w+1W\nSZ0n3kXByq9+sQwREEwaGMKbxt8S8IIi5nukpcwBOlIqFGCrr7mI30dzo0qkwbbC\nUCss0+ATpf+WuqXUtjBb0sGrq+ozO+kRLU3e0qO8Zt54nXj7OvraiHwaRqwVhYqA\nrlGXk8bXAgMBAAECggEAOtk0GGCtq+VeJwkBKf3huz9XAqsJ5LH6lena7ifcw3ki\ndmSGE+F2CzFzjUXnZzn+12Flwisk6yicWn9yJGRlWNsG62pxHcjlJlOIHuXVfPZL\nQBBBSwowNesgHVclLLS/Pio5/YVk+WiN8QlAHCmmokqPbnpMw7GjhzM32Px4rsSa\nsXhihyidvibXRS5Q7fIHlcH2I34RjhWWbV25QOYqO8FEtDD5JMJZNcIFa7Am+hK5\nNlyaTdeIObaJBhgDy/tdvD/iduvydNj7GhK5oI1xvFHr7tRajyDCbJZOsL8z/H/q\nRmkbjJRIIT5yoNd5h2kIL9d5kQm9MdW5XlocQ7O8AQKBgQDSiTVTkZ9VCFDDEaAn\n4iDy7kixeRsSYyZWOlI4vFm7YKnkRtXgtyIb4sEu6h1kmOSNGU4WbuEgvNxjzeiX\nEVvkUEjbe9rARJpM2DGBia6Ro3wkHcok+d+q5tUIKyV0/7mF4SRiAPvANN/ODman\nUr+SL4dZeff6j57H80rOYbTPuQKBgQDHqL3/8vTDRpM05P/1V2YjrP+ZDShN3QaF\no2t2OPOtlarnPCdnzRMuNaZzzmAIUPXGM+hug1m0JbA2PoOSGq90WnHQg9VXy3Of\nEbqy2BUQP/4rrqXDbsTkLZJajwW1bCR+UrNzTZ+OivGSg+nNIt+vi/edpoyevM0t\naDTV5MfzDwKBgQDGj1M04sVjm/kXUJs8oj8y/lqezroiiFJSxqRfD/yNBSiVu9zh\nF7bal+xcg75+7te232PPMnmut5AfrMYtG9kPpkxgfBoedVUVHlzqb+CtSIO/SD0q\nzGMPOq82CgNEqh3dzy3SJF1KtFNTci+MpTU5+Qts7uRacnNs3t7xcCLoOQKBgEO2\n/DGZYd/0yKpQ3GqGKNMCsnFjH/9AbhzW7vRannKJ5zujkC3JRK8QbRKrtLA9XQ3K\nvxL0I3FQsvHCw/bCbC1HG4C/pZSwINebOLm9RW+MdJS2F+wvXkGRHyjtht8f/USG\noewCMJI0l3e8m4gCQuET1Hg4a0rO97tlsz2z6QiLAoGBAMv5KPbmVgLBlLhtHey2\nIeBY5NDx91ezTKRnOKmcDnW/wI0zlYUCGxWGrfsSmNfXGaEwQ8WjIG2Gf/vDuC2x\nS65NLlooINveFRc8dxraLqP8gWB1Gc9yGwdddJ6Zq8bnfGuccxkboV5RCI3Rh4b7\nTT3U3Jr+IwxpleSvWZOTg9VN\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-deployer@dwdforecast.iam.gserviceaccount.com",
+  "client_id": "114920011771343889828",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-deployer%40dwdforecast.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
